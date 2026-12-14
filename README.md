@@ -4,9 +4,9 @@
 
 ## 成片《枫庭 · 冬雪春芽》
 
-[![《枫庭》冬雪到春芽的画面对比](examples/maple/media/winter-to-spring.png)](examples/maple/media/maple-courtyard.mp4)
+[![《枫庭》24 秒循环动画预览](examples/maple/media/maple-preview.gif)](examples/maple/media/maple-courtyard.mp4)
 
-[打开 MP4 视频](examples/maple/media/maple-courtyard.mp4) · [场景源码](examples/maple/maple_seasons.py)
+[打开原画质 MP4](examples/maple/media/maple-courtyard.mp4) · [冬春对比图](examples/maple/media/winter-to-spring.png) · [场景源码](examples/maple/maple_seasons.py)
 
 横向 162 点，竖屏 864 × 1536，24 fps，全长 24 秒。夏天有随水波闪动的阳光倒影，冬天灌木落叶、枝头积雪，入春后岸边的草和灌木逐渐返青。
 
