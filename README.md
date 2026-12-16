@@ -1,6 +1,15 @@
 # ASCII Motion
 
-用 Python 将文字描述或场景参考图片制作成字符画或像素点阵动画。渲染器支持可调点阵密度、循环导出和匀速滚动的源码面板。
+从文字或参考图创作人物、动物、物体、粒子、抽象图形和风景等题材的 Python 字符画或像素点阵动画。渲染器支持可调点阵密度、循环导出和匀速滚动的源码面板。
+
+## 非风景示例
+
+从仓库根目录运行，依赖见下方使用说明。
+
+```powershell
+py -3.11 scripts/render.py scripts/jellyfish.py jellyfish.mp4
+py -3.11 scripts/render.py scripts/orbit.py orbit.mp4 --mode ascii
+```
 
 ## 成片《枫庭 · 冬雪春芽》
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "ASCII Motion"
-  short_description: "Create looping Python ASCII animations from text or scene images"
-  default_prompt: "Use $ascii-motion to create a looping animated scene from my description or reference images."
+  short_description: "Create ASCII and dot animations of characters, objects, patterns and landscapes"
+  default_prompt: "Use $ascii-motion to create an original animation from my description or reference images."
